@@ -26,6 +26,6 @@ def _run():
         sys.exit(1)
     raw_bytecode = zlib.decompress(compressed)
     code_obj = marshal.loads(raw_bytecode)
-    exec(code_obj, {"__name__": "__main__"})
+    exec(code_obj, {"__name__": "__main__", "__file__": __file__})
 
 _run()
