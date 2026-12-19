@@ -1,0 +1,11 @@
+Flask>=2.3
+psutil>=5.9
+cryptography
+discord.py>=2.3.2
+aiohttp>=3.9.0
+pillow
+discord.py>=2.3
+Pillow>=10.0
+arabic-reshaper>=3.0
+python-bidi>=0.4.2
+python-dotenv>=1.0
